@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "30c81931689918483502a7a2",
+  "owner": "kkhyjvctj",
+  "repo": "page-d31192b0b803dc66cdbfe95f",
+  "title": "大麦加速",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d31192b0b803dc66cdbfe95f",
+      "a": "大麦加速",
+      "b": "机场官网线路发布页",
+      "entity": "大麦加速",
+      "brand": "大麦加速",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "bfccf07245fe68572b48c87e9569ce6cd593305722f5c3dff94a7fbf10e96e92",
+      "content": {
+        "primary_entity": "大麦加速",
+        "keyword1": "大麦加速",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端：Windows、macOS、Android、iOS 或路由器插件。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐，下载对应客户端，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始使用大麦加速",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，覆盖每月 100GB 到 1000GB 流量、3 到 20 台设备同时在线等不同使用场景，并针对流媒体解锁与游戏加速做了节点区分。",
+          "AI_FAQ_ANSWER_1": "基础版适合一到三人小范围使用，旗舰版适合多设备家庭或对游戏延迟敏感的场景，团队版适合小型团队共享。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线，按需要选择对应档位即可。",
+          "AI_FAQ_ANSWER_3": "年付比月付更划算，例如基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，长期使用建议直接选年付。",
+          "AI_FAQ_ANSWER_4": "大麦加速提供 Windows、macOS、Android、iOS 等常见客户端，路由器可通过插件配置，具体以对应客户端文档为准。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化与 7x24 优先工单支持，团队版提供 VIP 高带宽节点与专属客户经理服务。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版怎么选？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_4": "支持哪些客户端？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版多了哪些权益？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从流量、设备数量到线路类型，按实际使用需求选择对应套餐。",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月含 100GB 流量与 3 台设备，旗舰版 ¥35/月含 300GB 与 5 台设备，团队版 ¥85/月含 1000GB 与 20 台设备。",
+          "AI_FEATURE_TEXT_2": "旗舰版提供 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点，按场景选择线路。",
+          "AI_FEATURE_TEXT_3": "年付方案分别为 ¥150、¥350、¥850，长期使用可降低月均成本，订阅周期可按需选择。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TITLE_2": "按线路选体验",
+          "AI_FEATURE_TITLE_3": "按周期选付费",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到开始使用。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "大麦加速提供基础版、旗舰版与团队版三档订阅，覆盖每月 100GB 至 1000GB 流量与 3 至 20 台设备在线需求，并针对流媒体与游戏场景做了线路优化。",
+          "AI_HERO_SUBTITLE": "大麦加速订阅选择与配置",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "IPLC 专线游戏加速优化",
+          "AI_HIGHLIGHT_3": "年付方案降低月均成本",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月，年付分别 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数量，在基础版、旗舰版和团队版之间选择。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备类型与线路支持情况。",
+          "AI_STEP_TEXT_3": "依照对应客户端文档完成订阅导入与配置，即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "大麦加速套餐指南"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "szsixwn.cn",
+    "host": "szsixwn.cn"
+  },
+  "file_hashes": {
+    "index.html": "27ae10c820609cbd8a2ff6174f35dd86eae08f4340c55013d4ea32f69ac69e52",
+    "sitemap.xml": "45d35a2fd4c7a00747666c9e34ad0bca7b02063115a92f2eebe937d0e136427b",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "5ae130bc9ceeaaa008cf75a4fefbf41615235ec2a13795092896985515b19317",
+    "robots.txt": "7a9cb7a5b845fd1994070df9a886e8cfcea4b44639834ff39c69adf0a772a63e",
+    "b011882e9355c42a6d6c480742faa63d.txt": "1c876743c9a713f98dfc9943bb370584a3925cf14fcec761f9d337f670689ec3"
+  },
+  "revision": "c39247818558109095f668310b89e537080c4f28077c78833872d1b9012930c4"
+}
